@@ -1,0 +1,32 @@
+{
+ "task": "regression",
+ "target": "Traffic Count",
+ "columns": [
+  "Post",
+  "Inside_Post",
+  "Facility_Hugh L. Carey Tunnel",
+  "Facility_Queens Midtown Tunnel",
+  "Day_of_Week_Monday",
+  "Day_of_Week_Saturday",
+  "Day_of_Week_Sunday",
+  "Day_of_Week_Thursday",
+  "Day_of_Week_Tuesday",
+  "Day_of_Week_Wednesday"
+ ],
+ "defaults": {
+  "Post": 0.0,
+  "Inside_Post": 0.0,
+  "Facility_Hugh L. Carey Tunnel": 0.0,
+  "Facility_Queens Midtown Tunnel": 0.0,
+  "Day_of_Week_Monday": 0.0,
+  "Day_of_Week_Saturday": 0.0,
+  "Day_of_Week_Sunday": 0.0,
+  "Day_of_Week_Thursday": 0.0,
+  "Day_of_Week_Tuesday": 0.0,
+  "Day_of_Week_Wednesday": 0.0
+ },
+ "err_lo": -6694.894878045825,
+ "err_hi": 5295.502916733758,
+ "level": 0.9,
+ "measured_coverage": 0.8590909090909091
+}
