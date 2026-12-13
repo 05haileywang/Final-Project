@@ -21,7 +21,8 @@ The dependent variable is the number of passenger cars entering Manhattan throug
 3. Stakeholder 
 The Metropolitan Transportation Authority, a public authority, manages a transportation network that includes areas around New York City, Long Island, Southeastern New York State, and Connecticut. Understanding the impact of congestion pricing on traffic volumes is important for lawmakers, who want to understand the effectiveness of their policies. 
 
-4. Models 
+4. Models
+
 Model 1: Differences-in-Differences Regression 
 The DiD model helps compare changes in daily 2-axle passenger car traffic going into the CRZ with changes in traffic going into Greater Manhattan before and after January 5, 2025. The regression will include controls for the day of the week, facility, and whether congestion pricing was in effect. An analysis of pre-policy trends between the two areas will evaluate the parallel trends assumption of DiD. 
 
