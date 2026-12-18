@@ -11,7 +11,18 @@
   "Day_of_Week_Sunday",
   "Day_of_Week_Thursday",
   "Day_of_Week_Tuesday",
-  "Day_of_Week_Wednesday"
+  "Day_of_Week_Wednesday",
+  "Month_August",
+  "Month_December",
+  "Month_February",
+  "Month_January",
+  "Month_July",
+  "Month_June",
+  "Month_March",
+  "Month_May",
+  "Month_November",
+  "Month_October",
+  "Month_September"
  ],
  "defaults": {
   "Post": 0.0,
@@ -23,10 +34,21 @@
   "Day_of_Week_Sunday": 0.0,
   "Day_of_Week_Thursday": 0.0,
   "Day_of_Week_Tuesday": 0.0,
-  "Day_of_Week_Wednesday": 0.0
+  "Day_of_Week_Wednesday": 0.0,
+  "Month_August": 0.0,
+  "Month_December": 0.0,
+  "Month_February": 0.0,
+  "Month_January": 0.0,
+  "Month_July": 0.0,
+  "Month_June": 0.0,
+  "Month_March": 0.0,
+  "Month_May": 0.0,
+  "Month_November": 0.0,
+  "Month_October": 0.0,
+  "Month_September": 0.0
  },
- "err_lo": -6694.894878045825,
- "err_hi": 5295.502916733758,
+ "err_lo": -6172.3744414127195,
+ "err_hi": 4511.183153904093,
  "level": 0.9,
- "measured_coverage": 0.8590909090909091
+ "measured_coverage": 0.9136363636363637
 }
